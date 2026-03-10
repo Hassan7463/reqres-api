@@ -14,3 +14,18 @@ class ApiClient:
         response = requests.get(url, headers=self.headers, params=params)
         return response
 
+    def post(self, endpoint, payload):
+        url = self.BASE_URL + endpoint
+        response_push = requests.post(url, json=payload, headers=self.headers)
+        return response_push
+
+    def put(self,endpoint, payload):
+        url = self.BASE_URL + endpoint
+        response_put = requests.put(url, json=payload, headers=self.headers)
+        return response_put
+
+    def delete(self,endpoint):
+        url = self.BASE_URL + endpoint
+        print("The url is: ", url)
+        response_delete = requests.delete(url, headers=self.headers)
+        return response_delete
