@@ -1,0 +1,10 @@
+# IDE files
+.idea/
+
+# Python cache
+__pycache__/
+tests/__pycache__/
+utils/__pycache__/
+
+# Reports folder
+reports/
