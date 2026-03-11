@@ -16,8 +16,8 @@ class ApiClient:
 
     def post(self, endpoint, payload):
         url = self.BASE_URL + endpoint
-        response_push = requests.post(url, json=payload, headers=self.headers)
-        return response_push
+        response_post = requests.post(url, json=payload, headers=self.headers)
+        return response_post
 
     def put(self,endpoint, payload):
         url = self.BASE_URL + endpoint
